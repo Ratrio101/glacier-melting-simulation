@@ -75,6 +75,10 @@ pip install -r requirements.txt
 ```python
 python glacier_model.py
 ```
+или с поддержкой GUI:
+```python
+python glacier_gui.py
+```
 
 ## 📊 Что делает скрипт
 - Подготовка данных: Проверка региона (g.region) и проекций входных растров.
