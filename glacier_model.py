@@ -1168,8 +1168,3 @@ def run_glacier_model(config=CONFIG):
     print(f"Qm: min={results_df['Qm'].min():.1f}, max={results_df['Qm'].max():.1f}")
     print(f"Абляция: {results_df['ablation_mm'].sum():.2f} мм")
     print("\n✓ ГОТОВО!")
-
-# ЗАПУСК МОДЕЛИ
-if __name__ == "__main__":
-    CONFIG = ask_period_from_user(CONFIG)  # запрашиваем даты
-    run_glacier_model(CONFIG)              # запускаем программу
